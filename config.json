@@ -1,0 +1,9 @@
+{
+  "vision_base_url": "https://api.openai.com/v1",
+  "vision_api_key": "sk-你的视觉模型Key",
+  "vision_model": "gpt-4o-mini",
+
+  "text_base_url": "https://api.deepseek.com/v1",
+  "text_api_key": "sk-你的文本模型Key",
+  "text_model": "deepseek-chat"
+}
